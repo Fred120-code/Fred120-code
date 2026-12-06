@@ -16,11 +16,11 @@ I build practical web applications and SaaS products, with a focus on clean user
 
 ## About me
 
-- 🎓 Computer Science and Computer Engineering student.
-- 💻 Building full-stack web applications with JavaScript and TypeScript.
-- 🚀 Interested in SaaS products, backend architecture, automation, and deployment.
-- 🛠️ Currently strengthening my DevOps foundations: Linux, Docker, CI/CD, and cloud infrastructure.
-- 🎯 Goal: build useful products from development through deployment and maintenance.
+- Computer Science and Computer Engineering student.
+- Building full-stack web applications with JavaScript and TypeScript.
+- Interested in SaaS products, backend architecture, automation, and deployment.
+- Currently strengthening my DevOps foundations: Linux, Docker, CI/CD, and cloud infrastructure.
+- Goal: build useful products from development through deployment and maintenance.
 
 ## Featured projects
 
